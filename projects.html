@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects | Payal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#070712;
+    color:white;
+    min-height:100vh;
+    overflow-x:hidden;
+}
+
+/* Background Glow */
+body::before{
+    content:"";
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#a855f7;
+    filter:blur(180px);
+    top:-100px;
+    left:-100px;
+    opacity:0.4;
+    z-index:-1;
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:#3b82f6;
+    filter:blur(180px);
+    bottom:-100px;
+    right:-100px;
+    opacity:0.4;
+    z-index:-1;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    color:#a855f7;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#a855f7;
+}
+
+/* Title */
+.title{
+    text-align:center;
+    margin-top:50px;
+    font-size:45px;
+    color:#a855f7;
+    text-shadow:0 0 20px #a855f7;
+}
+
+/* Projects */
+.projects{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px;
+}
+
+/* Card */
+.project-card{
+    position:relative;
+    overflow:hidden;
+
+    background:rgba(255,255,255,0.05);
+    border:1px solid rgba(168,85,247,0.3);
+    border-radius:25px;
+    padding:30px;
+    text-align:center;
+    backdrop-filter:blur(12px);
+
+    transition:0.4s;
+}
+
+.project-card::before{
+    content:"";
+    position:absolute;
+    width:200%;
+    height:200%;
+    background:linear-gradient(
+        45deg,
+        transparent,
+        rgba(168,85,247,0.25),
+        transparent
+    );
+    top:-50%;
+    left:-150%;
+    transform:rotate(25deg);
+    transition:0.8s;
+}
+
+.project-card:hover::before{
+    left:120%;
+}
+
+.project-card:hover{
+    transform:translateY(-10px) scale(1.03);
+    box-shadow:0 0 35px rgba(168,85,247,0.5);
+}
+
+.project-icon{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.project-card h3{
+    color:#a855f7;
+    margin-bottom:12px;
+}
+
+.project-card p{
+    color:#cbd5e1;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.tech{
+    margin-bottom:20px;
+    color:#94a3b8;
+    font-size:14px;
+}
+
+/* Button */
+.project-btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:linear-gradient(90deg,#a855f7,#3b82f6);
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.project-btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px #a855f7;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .title{
+        font-size:32px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">PAYAL</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="reference.html">Reference</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<h1 class="title">🚀 My Projects</h1>
+
+<section class="projects">
+
+    <!-- AI Study Planner -->
+    <div class="project-card">
+        <div class="project-icon">📚</div>
+
+        <h3>Study Planner</h3>
+
+        <p>
+            Flask based smart study planner with Login System,
+            Java MCQ Quiz, Result Dashboard and Congratulations Page.
+        </p>
+
+        <div class="tech">Python • Flask • HTML • CSS</div>
+
+        <a href="http://127.0.0.1:5001/"
+           target="_blank"
+           class="project-btn">
+           🚀 Live Demo
+        </a>
+    </div>
+
+    <!-- Login Form -->
+    <div class="project-card">
+        <div class="project-icon">🔐</div>
+
+        <h3>Animated Login Form</h3>
+
+        <p>
+            Modern animated login form with glassmorphism effect
+            and responsive design.
+        </p>
+
+        <div class="tech">HTML • CSS • JavaScript</div>
+
+        <a href="login-form.html"
+           class="project-btn">
+           View Project
+        </a>
+    </div>
+
+    <!-- Password Generator -->
+    <div class="project-card">
+        <div class="project-icon">⚡</div>
+
+        <h3>Password Generator</h3>
+
+        <p>
+            Generate secure and strong passwords instantly
+            with advanced customization options.
+        </p>
+
+        <div class="tech">HTML • CSS • JavaScript</div>
+
+        <a href="c:\Users\user\Desktop\password generator.pdf"
+        class="project-btn">
+"
+           
+           View Project
+        </a>
+    </div>
+
+    <!-- Quiz System -->
+    <div class="project-card">
+        <div class="project-icon">🧠</div>
+
+        <h3>Online Quiz System</h3>
+
+        <p>
+            Interactive quiz platform with MCQ questions,
+            score calculation and result analysis.
+        </p>
+
+        <div class="tech">Java • HTML • CSS</div>
+
+        <a href="online-quiz.html"
+           class="project-btn">
+           View Project
+        </a>
+    </div>
+
+    <!-- Portfolio -->
+    <div class="project-card">
+        <div class="project-icon">🌐</div>
+
+        <h3>Personal Portfolio Website</h3>
+
+        <p>
+            Professional portfolio website showcasing
+            skills, projects and achievements.
+        </p>
+
+        <div class="tech">HTML • CSS • Responsive UI</div>
+
+        <a href="index.html"
+           class="project-btn">
+           View Portfolio
+        </a>
+    </div>
+
+</section>
+
+</body>
+</html>

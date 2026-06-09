@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reference | SCPL Infotech</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#050510;
+    overflow:hidden;
+    color:white;
+}
+
+/* GLOW */
+body::before{
+    content:"";
+    position:absolute;
+    width:600px;
+    height:600px;
+    background:radial-gradient(circle,#a855f7,#22d3ee,#fbbf24);
+    filter:blur(160px);
+    top:10%;
+    left:10%;
+    animation:move 6s infinite alternate ease-in-out;
+    z-index:0;
+}
+
+@keyframes move{
+    from{transform:translate(0,0);}
+    to{transform:translate(250px,200px);}
+}
+
+/* CARD */
+.card{
+    position:relative;
+    width:92%;
+    max-width:1000px;
+    min-height:650px;
+
+    display:flex;
+    gap:40px;
+
+    padding:50px;
+    border-radius:25px;
+
+    background:url("spcl.png");
+    background-size:cover;
+    background-position:center;
+
+    box-shadow:0 0 90px rgba(168,85,247,0.75);
+    border:1px solid rgba(255,255,255,0.2);
+
+    overflow:hidden;
+    z-index:2;
+}
+
+/* DARK OVERLAY */
+.card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.65);
+    z-index:0;
+}
+
+/* LEFT */
+.left{
+    flex:1;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1;
+}
+
+/* 🟣 EGG SHAPE BIG PROFILE */
+.left img{
+    width:280px;
+    height:340px;
+
+    object-fit:cover;
+    border-radius:60% / 45%;
+
+    border:6px solid #a855f7;
+    box-shadow:
+        0 0 25px #a855f7,
+        0 0 70px rgba(168,85,247,0.6);
+
+    transition:0.4s;
+}
+
+.left img:hover{
+    transform:scale(1.08) rotate(-2deg);
+}
+
+/* RIGHT */
+.right{
+    flex:1.6;
+    z-index:1;
+}
+
+/* TITLE */
+h2{
+    color:#fff;
+    font-size:30px;
+}
+
+h3{
+    color:#a855f7;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+/* DESCRIPTION */
+.desc{
+    font-size:14px;
+    color:#e2e8f0;
+    line-height:1.8;
+    margin:15px 0;
+}
+
+/* INFO */
+.info{
+    margin:10px 0;
+    padding:10px 14px;
+    font-size:14px;
+    color:#0f172a;
+    background:rgba(255,255,255,0.92);
+    border-left:4px solid #a855f7;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.info:hover{
+    transform:translateX(6px);
+}
+
+/* TAGS */
+.tags span{
+    display:inline-block;
+    margin:5px;
+    padding:6px 12px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(168,85,247,0.3);
+    font-size:12px;
+}
+
+/* MAP */
+.map-box{
+    margin-top:15px;
+    border-radius:15px;
+    overflow:hidden;
+    border:2px solid #a855f7;
+    box-shadow:0 0 25px rgba(168,85,247,0.5);
+}
+
+.map-box iframe{
+    width:100%;
+    height:220px;
+    border:0;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+    .card{
+        flex-direction:column;
+        text-align:center;
+        padding:25px;
+    }
+
+    .left img{
+        width:200px;
+        height:240px;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="card">
+
+    <!-- LEFT -->
+    <div class="left">
+        <img src="profile2.png" alt="Profile">
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <h2>SCPL INFOTECH</h2>
+        <h3>Founder & CEO - Sanjay Shah</h3>
+
+        <p class="desc">
+            SPCL Infotech is a trusted IT company for freshers and interns providing real-world project experience, learning support and strong career growth opportunities.
+        </p>
+
+        <div class="info">📍 2026@ SCPL infotect services & solution pvt ltd Pune, Maharashtra, India</div>
+        <div class="info">🏢 SCPL Infotech Pvt. Ltd.</div>
+        <div class="info">🚀 Internship & Training Opportunities</div>
+
+        <div class="tags">
+            <span>Innovation</span>
+            <span>Growth</span>
+            <span>Learning</span>
+        </div>
+
+        <!-- MAP -->
+        <div class="map-box">
+            <iframe
+                src="https://www.google.com/maps?q=SCPL%20Infotech%20Warje%20Pune&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

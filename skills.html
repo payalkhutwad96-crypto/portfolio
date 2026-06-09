@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills | Payal Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background:#070712;
+    color:white;
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 8%;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(10px);
+}
+
+.logo{
+    color:#a855f7;
+    font-size:22px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#a855f7;
+}
+
+/* TITLE */
+.title{
+    text-align:center;
+    font-size:40px;
+    margin:30px 0;
+    color:#a855f7;
+    text-shadow:0 0 20px #a855f7;
+}
+
+/* SECTION */
+.skills-section{
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+/* CARD */
+.skill-card{
+    width:90%;
+    max-width:750px;
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(12px);
+    padding:30px;
+    border-radius:20px;
+    border:1px solid rgba(168,85,247,0.3);
+    box-shadow:0 0 30px rgba(168,85,247,0.2);
+}
+
+/* SKILL */
+.skill{
+    margin:18px 0;
+}
+
+.skill p{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:6px;
+}
+
+/* BAR */
+.bar{
+    width:100%;
+    height:12px;
+    background:rgba(255,255,255,0.1);
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* FILL */
+.fill{
+    height:100%;
+    border-radius:20px;
+    animation:load 2s ease-in-out;
+}
+
+@keyframes load{
+    from{width:0;}
+}
+
+/* COLORS */
+.c{width:90%; background:#a855f7;}
+.cpp{width:80%; background:#22d3ee;}
+.python{width:75%; background:#fbbf24;}
+.java{width:85%; background:#3b82f6;}
+.linux{width:70%; background:#10b981;}
+.dbms{width:88%; background:#f97316;}
+
+/* NEW ADDED SKILLS */
+.html{width:92%; background:#e34c26;}
+.css{width:90%; background:#264de4;}
+.javascript{width:80%; background:#f7df1e; color:black;}
+.dsu{width:70%; background:#a855f7;}
+.dcn{width:75%; background:#22c55e;}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">PAYAL</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<h1 class="title">✨ My Skills</h1>
+
+<section class="skills-section">
+
+<div class="skill-card">
+
+    <div class="skill">
+        <p>C Language <span>90%</span></p>
+        <div class="bar"><div class="fill c"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>C++ <span>80%</span></p>
+        <div class="bar"><div class="fill cpp"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Python <span>75%</span></p>
+        <div class="bar"><div class="fill python"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Java <span>90%</span></p>
+        <div class="bar"><div class="fill java"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>HTML <span>70%</span></p>
+        <div class="bar"><div class="fill html"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>CSS <span>50%</span></p>
+        <div class="bar"><div class="fill css"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>JavaScript <span>50%</span></p>
+        <div class="bar"><div class="fill javascript"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>Linux <span>70%</span></p>
+        <div class="bar"><div class="fill linux"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>DBMS <span>85%</span></p>
+        <div class="bar"><div class="fill dbms"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>DSU <span>90%</span></p>
+        <div class="bar"><div class="fill dsu"></div></div>
+    </div>
+
+    <div class="skill">
+        <p>DCN <span>90%</span></p>
+        <div class="bar"><div class="fill dcn"></div></div>
+    </div>
+
+</div>
+
+</section>
+
+</body>
+</html>

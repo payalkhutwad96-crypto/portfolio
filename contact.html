@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Payal Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">PAYAL</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="reference.html">reference</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+
+    <div class="contact-card">
+
+        <h2>📞 Contact Me</h2>
+        <p>Send your message here 🚀</p>
+
+        <!-- EMAIL FORM (Web3Forms) -->
+        <form action="https://api.web3forms.com/submit" method="POST">
+
+            <input type="hidden" name="access_key" value="6c5fa1e4-f7a7-4d53-8ef0-3efdc754f453">
+
+            <input type="text" name="name" placeholder="Your Name" required>
+
+            <input type="email" name="email" placeholder="Your Email" required>
+
+            <textarea name="message" rows="5" placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn">Send Email</button>
+
+        </form>
+
+        <br>
+
+        <!-- WHATSAPP INPUTS -->
+        <input type="text" id="name" placeholder="Your Name">
+        <input type="tel" id="phone" placeholder="Contact Number">
+        <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+
+        <button class="btn" onclick="sendWhatsApp()">
+            💬 Send on WhatsApp
+        </button>
+
+    </div>
+
+</section>
+
+<!-- WHATSAPP SCRIPT -->
+<script>
+function sendWhatsApp() {
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let message = document.getElementById("message").value;
+
+    let url = "https://wa.me/919373550933?text="
+        + "Name: " + name + "%0A"
+        + "Phone: " + phone + "%0A"
+        + "Message: " + message;
+
+    window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html>
